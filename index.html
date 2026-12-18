@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Burguer - Melhor Hambúrguer do Brasil</title>
+    <meta name="description" content="Peça os melhores hambúrgueres artesanais na Avenida Paulista. Aberto de Seg à Dom, das 18h às 22h.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dev Burguer - Melhor Hambúrguer do Brasil">
+    <meta property="og:description" content="Hambúrgueres artesanais e suculentos e bebidas geladas. Confira nosso menu online!">
+    <meta property="og:image" content="./img/logo-Lanche.jpg">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./estilo.css">
+    <!-- Font Awesome para o ícone do carrinho -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="w-full bg-zinc-900 py-10 px-4 flex flex-col justify-center items-center text-center">
+        <img 
+            class="w-20 h-20 object-cover rounded-full border-2 border-white shadow-md" 
+            src="./img/logo-Lanche.jpg" 
+            alt="Logo DevBurguer"
+        >
+        <h1 class="text-3xl mt-4 mb-1 font-bold text-white">Dev Burguer</h1>
+        <span class="text-zinc-300 font-medium text-sm">Avenida Paulista número 14, São Paulo - SP</span>
+
+        <div class="bg-green-600 px-4 py-1.5 rounded-lg mt-4" id="date-span">
+            <span class="text-white font-medium text-sm">Seg à Dom - 18:00 às 22:00</span>
+        </div>
+    </header>
+
+    <!-- Título do Menu -->
+    <h2 class="text-2xl md:text-3xl font-bold text-center mt-8 mb-6">Conheça nosso Menu</h2>
+
+    <!-- Menu (mais largo em telas grandes para não espremer os cards) -->
+    <div id="Menu" class="max-w-4xl lg:max-w-6xl mx-auto px-4 md:px-6 pb-12">
+        <!-- 1 coluna no celular, 2 colunas a partir de 768px (md) -->
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Card 1 -->
+            <div class="flex gap-4 items-stretch bg-white p-4 rounded-xl shadow-sm border border-zinc-200">
+                <img 
+                    src="./img/Burguer2.jpg" 
+                    alt="Hambúrguer Smash" 
+                    class="w-28 h-28 md:w-32 md:h-32 rounded-lg object-cover shrink-0 self-center hover:scale-105 hover:-rotate-2 duration-300"
+                >
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="font-bold text-base">Hambúrguer Smash</p>
+                        <p class="text-sm text-zinc-600 mt-1 leading-relaxed">
+                            Carne prensada na chapa quente, gerando bordas crocantes e crosta caramelizada, mantendo o interior úmido.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-4 pt-2">
+                        <p class="font-bold text-base text-zinc-900">R$ 19.90</p>
+                        <button 
+                            type="button" 
+                            class="bg-gray-900 hover:bg-gray-800 px-4 py-1.5 rounded-md cursor-pointer transition add-to-cart-btn"
+                            aria-label="Adicionar Hambúrguer Smash ao carrinho"
+                            data-name="Hambúrguer Smash"
+                            data-price="19.90"
+                        >
+                            <i class="fa fa-cart-plus text-base text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flex gap-4 items-stretch bg-white p-4 rounded-xl shadow-sm border border-zinc-200">
+                <img 
+                    src="./img/Burguer1.jpg" 
+                    alt="Burger House" 
+                    class="w-28 h-28 md:w-32 md:h-32 rounded-lg object-cover shrink-0 self-center hover:scale-105 hover:-rotate-2 duration-300"
+                >
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="font-bold text-base">Burguer House</p>
+                        <p class="text-sm text-zinc-600 mt-1 leading-relaxed">
+                            Carne temperada, pão macio, queijo, salada e molhos básicos como maionese, ketchup ou mostarda.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-4 pt-2">
+                        <p class="font-bold text-base text-zinc-900">R$ 16.90</p>
+                        <button 
+                            type="button" 
+                            class="bg-gray-900 hover:bg-gray-800 px-4 py-1.5 rounded-md cursor-pointer transition add-to-cart-btn"
+                            aria-label="Adicionar Burger House ao carrinho"
+                            data-name="Burguer House"
+                            data-price="16.90"
+                        >
+                            <i class="fa fa-cart-plus text-base text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flex gap-4 items-stretch bg-white p-4 rounded-xl shadow-sm border border-zinc-200">
+                <img 
+                    src="./img/Coca-Cola.jpg" 
+                    alt="Coca-Cola" 
+                    class="w-28 h-28 md:w-32 md:h-32 rounded-lg object-cover shrink-0 self-center hover:scale-105 hover:-rotate-2 duration-300"
+                >
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="font-bold text-base">Coca-lata</p>
+                        <p class="text-sm text-zinc-600 mt-1 leading-relaxed">
+                         Um refrigerante gaseificado de sabor cola, não alcoólico, com fórmula clássica e refrescante. 
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-4 pt-2">
+                        <p class="font-bold text-base text-zinc-900">R$ 7.68</p>
+                        <button 
+                            type="button" 
+                            class="bg-gray-900 hover:bg-gray-800 px-4 py-1.5 rounded-md cursor-pointer transition add-to-cart-btn"
+                            aria-label="Adicionar Coca-Cola ao carrinho"
+                            data-name="Coca-lata"
+                            data-price="7.68"
+                        >
+                            <i class="fa fa-cart-plus text-base text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="flex gap-4 items-stretch bg-white p-4 rounded-xl shadow-sm border border-zinc-200">
+                <img 
+                    src="./img/Burguer4.jpg" 
+                    alt="Big Burger" 
+                    class="w-28 h-28 md:w-32 md:h-32 rounded-lg object-cover shrink-0 self-center hover:scale-105 hover:-rotate-2 duration-300"
+                >
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="font-bold text-base">Big Burger</p>
+                        <p class="text-sm text-zinc-600 mt-1 leading-relaxed">
+                            Dois hambúrgueres suculentos grelhados na chapa, queijo derretido em dobro, bacon crocante, alface americana fresquinha, tomate e nosso molho especial da casa, servidos no pão brioche selado na manteiga.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-4 pt-2">
+                        <p class="font-bold text-base text-zinc-900">R$ 22.40</p>
+                        <button 
+                            type="button" 
+                            class="bg-gray-900 hover:bg-gray-800 px-4 py-1.5 rounded-md cursor-pointer transition add-to-cart-btn"
+                            aria-label="Adicionar Big Burger ao carrinho"
+                            data-name="Big Burger"
+                            data-price="22.40"
+                        >
+                            <i class="fa fa-cart-plus text-base text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="flex gap-4 items-stretch bg-white p-4 rounded-xl shadow-sm border border-zinc-200">
+                <img 
+                    src="./img/Fanta.jpg" 
+                    alt="Fanta Uva" 
+                    class="w-28 h-28 md:w-32 md:h-32 rounded-lg object-cover shrink-0 self-center hover:scale-105 hover:-rotate-2 duration-300"
+                >
+
+             <div class="flex-1 flex flex-col justify-between">
+                 <div>
+             <p class="font-bold text-base">Fanta Uva-Lata</p>
+             <p class="text-sm text-zinc-600 mt-1 leading-relaxed">
+          A Fanta Uva é um refrigerante gaseificado sabor uva, com perfil adocicado, frutado e refrescante, feito com suco concentrado de uva e, em algumas formulações, suco concentrado de maçã ou limão.
+          </p>
+      </div>
+
+     <div class="flex items-center justify-between mt-4 pt-2">
+    <p class="font-bold text-base text-zinc-900">R$ 7.68</p>
+        <button 
+          type="button" 
+          class="bg-gray-900 hover:bg-gray-800 px-4 py-1.5 rounded-md cursor-pointer transition add-to-cart-btn"
+              aria-label="Adicionar Fanta Uva ao carrinho"
+              data-name="Fanta Uva-Lata"
+              data-price="7.68"
+                 >
+                            <i class="fa fa-cart-plus text-base text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="flex gap-4 items-stretch bg-white p-4 rounded-xl shadow-sm border border-zinc-200">
+                <img 
+                    src="./img/Carnes3.jpg" 
+                    alt="Hambúrguer Triplo" 
+                        class="w-28 h-28 md:w-32 md:h-32 rounded-lg object-cover shrink-0 self-center hover:scale-105 hover:-rotate-2 duration-300">
+
+                    <div class="flex-1 flex flex-col justify-between min-w-0">
+                        <div>
+                        <p class="font-bold text-base">Hambúrguer Triplo </p>
+                        <p class="text-sm text-zinc-600 mt-1 leading-relaxed">
+                        Um hambúrguer Triplo de carne é um lanche montado com três discos de carne (geralmente bovinos, artesanais ou smash) servidores no mesmo pão, quase sempre acompanhados de queijo derretido e molhos.
+                        </p>
+                    </div>
+
+        <div class="flex items-center justify-between mt-4 pt-2">
+       <p class="font-bold text-base text-zinc-900 ">R$ 23.78</p>
+      <button 
+    type="button" 
+    class="bg-gray-900 hover:bg-gray-800 px-4 py-1.5 rounded-md cursor-pointer transition add-to-cart-btn"
+    aria-label="Adicionar Hambúrguer Triplo ao carrinho" data-name="Hambúrguer Triplo" data-price="23.78">
+    
+  
+    <i class="fa fa-cart-plus text-base text-white"></i>
+    </button>
+
+       </div>
+    </div>
+</div>
+             </main>
+
+
+
+<!--Modal unico-->
+
+<div id="cart-modal"
+class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden">
+
+<div class="bg-white p-5 rounded-b-md w-[90%] max-w-[600px]">
+<h2 class="text-center font-bold text-2xl mb-2">
+Meu carrinho 
+
+</h2>
+
+<div id="cart-items" class="flex justify-between mb-2 flex-col gap-2"></div>
+
+<p class="font-bold">
+    Total: R$ <span id="cart-total">0.00</span>
+</p>
+
+
+<input type="text"placeholder="Digite seu endereço" id="address" class="w-full border-2 p-1 mt-2 rounded">
+
+<p id="address-warn" class="text-red-500 text-sm mt-1 hidden">
+    
+   Digite seu endereço completo  
+
+</p>
+
+<div class="flex items-center justify-between mt-4">
+    <button id="close-modal-btn" type="button" class="bg-red-600 text-white p-4 py-1 rounded cursor-pointer">
+        Fechar
+    </button>
+
+    <button id="checkout-btn" type="button" class="bg-green-700 text-white p-4 py-1 rounded cursor-pointer">
+        Finalizar Pedido
+    </button>
+
+</div>
+
+</div>
+
+</div>
+
+
+   <footer class="w-full bg-red-500 py-2 fixed bottom-0 z-40 flex items-center justify-center left-0">
+         <button class="flex items-center gap-2 text-white font-bold" id="cart-btn">
+                                
+         (<span id="cart-count">0</span>)
+             Veja meu carrinho
+             <i class="fa fa-cart-plus text-lg text-white"></i>
+
+  </button>
+
+    </footer>
+
+    <script src="script.js"></script>
+         
+
+</body>
+</html>
